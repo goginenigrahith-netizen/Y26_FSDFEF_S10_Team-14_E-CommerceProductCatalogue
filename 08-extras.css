@@ -1,0 +1,16 @@
+/* performance: the video covers the aurora on film pages, so stop painting it; lighter text glow */
+body.ambf .aur i,body.sfilm .aur i,body.tea .aur i{animation:none;display:none}
+body.sfilm .fbreak h2,body.ambf .fbreak h2,body.sfilm .head h2,body.sfilm .head p,body.ambf .head h2,body.ambf .head p,body.ambf .pghead h1,body.ambf .pghead p,body.ambf .pghead .eyebrow{text-shadow:0 2px 3px rgba(8,5,12,.8),0 0 26px rgba(8,5,12,.85)}
+.sv{transform:translateZ(0);backface-visibility:hidden}
+
+/* Sound switch (pour sound that follows the film) */
+.snd{position:fixed;left:18px;bottom:18px;z-index:80;display:flex;align-items:center;gap:9px;height:42px;padding:0 16px 0 13px;border:1px solid var(--copper,#b87333);border-radius:30px;background:var(--ink,#1b1420);color:var(--champagne,#f1dfbf);font:500 12px/1 'Jost',sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;box-shadow:0 6px 18px rgba(20,10,20,.35);transition:background .25s,color .25s,transform .25s}
+.snd:hover{transform:translateY(-2px);background:var(--plum,#4a2040)}
+.snd .w1,.snd .w2{display:none}.snd .x{display:block}
+.snd.on{background:var(--copper,#b87333);color:#fff}
+.snd.on .w1,.snd.on .w2{display:block}.snd.on .x{display:none}
+@media(max-width:700px){.snd{left:12px;bottom:12px;height:38px;padding:0 13px 0 11px}}
+
+/* Keep shopping: no glossy swipe or colour slide on hover (the arrow still nudges) */
+.btn.solid.nofx::after{display:none}
+

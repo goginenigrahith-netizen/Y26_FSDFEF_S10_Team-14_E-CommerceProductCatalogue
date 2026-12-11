@@ -1,0 +1,25 @@
+/* search suggestions */
+.searchbox{position:relative}
+.sg{position:absolute;right:0;top:calc(100% + 14px);width:400px;max-width:92vw;background:rgba(14,8,20,.96);border:1px solid var(--line);border-radius:16px;padding:8px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .25s,transform .35s var(--ease),visibility .25s;z-index:200}
+.sg.on{opacity:1;visibility:visible;transform:none}
+.sg-i{display:grid;grid-template-columns:52px 1fr auto;gap:14px;align-items:center;padding:8px 10px;border-radius:10px;color:var(--ivory)}
+.sg-i img{width:52px;height:52px;object-fit:cover;border-radius:8px}
+.sg-i:hover,.sg-i.hot{background:rgba(212,120,74,.16)}
+.sg-t b{display:block;font-family:var(--display);font-weight:500;font-size:16px;letter-spacing:.02em}
+.sg-t i{display:block;font-style:normal;font-size:12px;color:var(--mute);margin-top:3px}
+.sg-i em{font-style:normal;font-family:var(--display);color:var(--champagne);font-size:15px}
+.sg mark{background:none;color:var(--copper)}
+.sg-all{display:block;width:100%;margin-top:6px;padding:12px;border-radius:10px;background:none;border:1px solid var(--line);color:var(--champagne);font:inherit;font-size:12px;letter-spacing:.18em;text-transform:uppercase;cursor:pointer}
+.sg-all:hover{border-color:var(--copper);color:var(--ivory)}
+.sg-empty{padding:16px;font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sg-empty button{background:none;border:1px solid var(--line);color:var(--ivory);border-radius:99px;padding:5px 12px;font:inherit;font-size:12px;cursor:pointer}
+.empty .chip{margin:0 4px}
+.sg-i img{opacity:1!important;visibility:visible!important;background:#2A1535;flex:none}
+.sg-note{padding:8px 12px 2px;font-size:12px;letter-spacing:.08em;color:var(--mute)}
+
+/* no translucent boxes behind text: legibility comes from soft text shadows only */
+body.sfilm .fbreak h2,body.ambf .fbreak h2{background:none!important;padding:0!important;border-radius:0}
+body.sfilm .head::before,body.hfilm .head::before,body.ambf .head::before{content:none!important}
+body.sfilm .fbreak h2,body.ambf .fbreak h2,body.sfilm .head h2,body.sfilm .head p,body.ambf .head h2,body.ambf .head p,body.ambf .pghead h1,body.ambf .pghead p,body.ambf .pghead .eyebrow{text-shadow:0 2px 4px rgba(8,5,12,.85),0 0 30px rgba(8,5,12,.9),0 0 70px rgba(8,5,12,.7)}
+body .fsec.fgap,body.sfilm .fsec.fgap,body.ambf .fsec.fgap{background:none!important}
+
