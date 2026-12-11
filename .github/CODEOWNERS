@@ -1,0 +1,34 @@
+# Replace the three usernames with the real GitHub usernames.
+# GitHub then asks the owner to review any pull request that touches their files.
+# Grahith: foundation, Home, Shop
+/css/01-base.css            @grahith-username
+/css/02-home.css            @grahith-username
+/css/06-overrides.css       @grahith-username
+/css/08-extras.css          @grahith-username
+/js/core/                   @grahith-username
+/js/pages/home.js           @grahith-username
+/js/pages/shop.js           @grahith-username
+/index.html                 @grahith-username
+/shop.html                  @grahith-username
+/audio/                     @grahith-username
+# Likhit: Coffee, Tea, Product, Our story
+/css/03-product.css         @likhit-username
+/css/05-films.css           @likhit-username
+/js/pages/category.js       @likhit-username
+/js/pages/product.js        @likhit-username
+/js/pages/about.js          @likhit-username
+/coffee.html                @likhit-username
+/tea.html                   @likhit-username
+/product.html               @likhit-username
+/about.html                 @likhit-username
+# Shankar: Wishlist, Cart, Checkout, Profile
+/css/04-bag.css             @shankar-username
+/css/07-account-checkout.css @shankar-username
+/js/pages/wishlist.js       @shankar-username
+/js/pages/cart.js           @shankar-username
+/js/pages/checkout.js       @shankar-username
+/js/pages/login.js          @shankar-username
+/wishlist.html              @shankar-username
+/cart.html                  @shankar-username
+/checkout.html              @shankar-username
+/login.html                 @shankar-username
